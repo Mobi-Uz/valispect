@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valispect"
+version = "0.1.0"
+description = "Lightweight structural schema validation, drift detection, and contract auditing for Python standard types."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Valispect Contributors" }
+]
+keywords = ["validation", "schema", "drift-detection", "data-quality", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/valispect/valispect"
